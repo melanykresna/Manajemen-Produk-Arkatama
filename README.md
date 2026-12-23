@@ -11,8 +11,8 @@ Aplikasi manajemen produk berbasis *React, TypeScript, Tailwind CSS, dan PWA* ya
 
 ## Akun Demo
 
-- **Username:** `emilys`
-- **Password:** `emilyspass`
+- *Username:* `emilys`
+- *Password:* `emilyspass`
 
 ## Menjalankan Project
 
@@ -21,7 +21,10 @@ npm install
 npm run dev
 ```
 
-Buka [http://localhost:5173](http://localhost:5173).
+Buka:
+
+- Local: [http://localhost:3000](http://localhost:3000)
+- Network: [http://192.168.0.103:3000](http://192.168.0.103:3000)
 
 Build & preview PWA:
 
